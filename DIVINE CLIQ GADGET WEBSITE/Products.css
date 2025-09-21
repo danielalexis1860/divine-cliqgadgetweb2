@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100%;
+    background-color: #0d001a;
+    color: #fff;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 2;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: #e252ff;
+  }
+  
+  .logo img {
+    width: 35px;
+    height: auto;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin-left: 650px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    font-size: 22px;
+  }
+  
+  .nav-links a:hover {
+    color: #00ffff;
+  }
+  
+  .dashboard-btn {
+    padding: 8px 20px;
+    border: 2px solid #e252ff;
+    border-radius: 20px;
+    color: #e252ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 20px;
+  }
+  
+  .dashboard-btn:hover {
+    background-color: #e252ff;
+    color: #fff;
+  }
+  
+  /* TEXT BEFORE IMAGE */
+  .features-list {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .feature-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  
+  .feature-item h3 {
+    color: #ff00ff;
+    min-width: 220px;
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  feature-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* image sliding */
+  .image-slider {
+    overflow: hidden;
+    padding: 1rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+  }
+  
+  .image-container {
+    display: flex;
+    gap: 1rem;
+    animation: slideLeft 20s linear infinite;
+  }
+  
+  .image-container img {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 1rem;
+    object-fit: cover;
+    height: auto;
+    transition: transform 0.3s;
+  }
+  
+  .image-container img:hover {
+    transform: scale(1.03);
+  }
+
+  /* FOR THE MARQUE CONTENT */
+
+  .Marque-downs{
+      margin-top:
+  }
+
+  .marquee {
+    background-color: #000;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 10px 0;
+   /* margin-top: -100px; */
+
+  }
+  
+  .marquee-content {
+    display: inline-block;
+    font-size: 2rem;
+    color: cyan;
+    animation: scrollLeft 15s linear infinite;
+  }
+
+  @keyframes scrollLeft {
+    0%   { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+  
